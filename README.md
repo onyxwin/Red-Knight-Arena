@@ -1,0 +1,4 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Cpath d=%27M32 3 57 11v21c0 15-10 25-25 29C17 57 7 47 7 32V11z%27 fill=%27%23e0212f%27/%3E%3C/svg%3E"><title>Red Knight Arena</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Inter:wght@400;500;600&display=swap"><link rel="stylesheet" href="style.css"></head>
+<body><div id="app"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="config.js"></script><script src="gfx.js"></script><script src="i18n.js"></script><script src="auth.js"></script></body></html>
